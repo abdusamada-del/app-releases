@@ -1,0 +1,16 @@
+{
+  "app": "mawqie",
+  "versionName": "6.9.2",
+  "versionCode": 52,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.2/Mawqie.apk",
+  "size": 8148964,
+  "notes": [
+    "Copy and Move to a folder now warn about points with the same name (Skip, Replace, or keep both)",
+    "Car: Search and Nearest removed; the map draws faster and no longer freezes",
+    "Car: speed dial moved to the driver's side (bottom left)",
+    "Car: Recenter sets the zoom for your speed, and the zoom follows your speed while driving",
+    "Car: compass at the top left switches between north up and driving direction",
+    "Settings \u203a Log keeps the last 5 errors",
+    "About \u203a Check for updates, and the app checks for new versions once a day"
+  ]
+}
