@@ -1,12 +1,11 @@
 {
   "app": "mawqie",
-  "versionName": "6.9.3",
-  "versionCode": 53,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.3/Mawqie.apk",
-  "size": 8168132,
+  "versionName": "6.9.4",
+  "versionCode": 54,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.4/Mawqie.apk",
+  "size": 8168936,
   "notes": [
-    "Folder screen: new Filter button (name with * ? wildcards or regex, Starts with PK SS PM JF JP HS HP HPM, Ends with, date, distance, invert)",
-    "With a filter on, Show / hide and Select visible work only on the filtered points; other points stay as they are",
-    "The title shows shown / total (filtered), e.g. 220 / 1258 (170)"
+    "Filter: new NUMBER row (From / To), e.g. PK from 12000 = tap PK, From 12000",
+    "Filter: Name as regex removed; NAME is contains or * ? wildcards"
   ]
 }
