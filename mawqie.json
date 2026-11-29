@@ -1,13 +1,12 @@
 {
   "app": "mawqie",
-  "versionName": "6.9.5",
-  "versionCode": 55,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.5/Mawqie.apk",
-  "size": 8171444,
+  "versionName": "→ Duroob Map 1.0",
+  "versionCode": 1001,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.0/Duroob_v1.0.apk",
+  "size": 8170748,
   "notes": [
-    "Red dot on the menu and About when a new version is available",
-    "Update button in About",
-    "Map zoom up to 26 (about 1 m), last tiles are enlarged",
-    "While loading, an enlarged lower-zoom tile is shown instead of grey squares"
+    "Mawqie is now Duroob Map, a new app installed next to Mawqie",
+    "Move your points: in Mawqie export them as GPX, then import the GPX in Duroob Map",
+    "When everything is in Duroob Map, uninstall Mawqie"
   ]
 }
