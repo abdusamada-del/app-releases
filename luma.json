@@ -1,10 +1,11 @@
 {
   "app": "luma",
-  "versionName": "3.15",
-  "versionCode": 18,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v3.15/LumaPlayer.apk",
-  "size": 7776979,
+  "versionName": "3.16",
+  "versionCode": 19,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v3.16/LumaPlayer.apk",
+  "size": 7809751,
   "notes": [
-    "Lists always open with the big title hidden \u2014 pull down to see it"
+    "Set a thumbnail from any frame in the editor (Edit \u2192 Thumbnail)",
+    "Remove thumbnail brings back the original picture"
   ]
 }
