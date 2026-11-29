@@ -1,11 +1,13 @@
 {
   "app": "mawqie",
-  "versionName": "6.9.4",
-  "versionCode": 54,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.4/Mawqie.apk",
-  "size": 8168936,
+  "versionName": "6.9.5",
+  "versionCode": 55,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.5/Mawqie.apk",
+  "size": 8171444,
   "notes": [
-    "Filter: new NUMBER row (From / To), e.g. PK from 12000 = tap PK, From 12000",
-    "Filter: Name as regex removed; NAME is contains or * ? wildcards"
+    "Red dot on the menu and About when a new version is available",
+    "Update button in About",
+    "Map zoom up to 26 (about 1 m), last tiles are enlarged",
+    "While loading, an enlarged lower-zoom tile is shown instead of grey squares"
   ]
 }
