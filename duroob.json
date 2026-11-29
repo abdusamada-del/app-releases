@@ -1,12 +1,12 @@
 {
   "app": "duroob",
-  "versionName": "1.2",
-  "versionCode": 3,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.2/Duroob_v1.2.apk",
-  "size": 8182192,
+  "versionName": "1.3",
+  "versionCode": 4,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.3/Duroob_v1.3.apk",
+  "size": 8183008,
   "notes": [
-    "Copy to / Move to: same folder list as the import window (folders first, then groups, shown / total)",
-    "Add new folder in Copy to / Move to opens the full folder dialog (points and tracks)",
-    "Smaller folder icons in the import and Copy / Move lists"
+    "Folder box in New / Edit point and line: same list as import, Add new folder opens the full folder dialog",
+    "Smaller folder icons in the Folder box",
+    "New icons: pin only (no square) in blue, red and green, in General"
   ]
 }
