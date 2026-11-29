@@ -1,12 +1,10 @@
 {
   "app": "duroob",
-  "versionName": "1.3",
-  "versionCode": 4,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.3/Duroob_v1.3.apk",
-  "size": 8183008,
+  "versionName": "1.4",
+  "versionCode": 5,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.4/Duroob_v1.4.apk",
+  "size": 8183164,
   "notes": [
-    "Folder box in New / Edit point and line: same list as import, Add new folder opens the full folder dialog",
-    "Smaller folder icons in the Folder box",
-    "New icons: pin only (no square) in blue, red and green, in General"
+    "About panel: width fits the text, update line on one line, smaller Created by line"
   ]
 }
