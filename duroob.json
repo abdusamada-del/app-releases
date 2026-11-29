@@ -1,13 +1,12 @@
 {
   "app": "duroob",
-  "versionName": "1.1",
-  "versionCode": 2,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.1/Duroob_v1.1.apk",
-  "size": 8181896,
+  "versionName": "1.2",
+  "versionCode": 3,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.2/Duroob_v1.2.apk",
+  "size": 8182192,
   "notes": [
-    "New import window like Locus: points and tracks each go to their own folder",
-    "Folder list with Add new folder, groups and shown / total counts",
-    "Delete other points / lines in folder remembers your last choice",
-    "No \"Points far away\" warning for points inside the UAE"
+    "Copy to / Move to: same folder list as the import window (folders first, then groups, shown / total)",
+    "Add new folder in Copy to / Move to opens the full folder dialog (points and tracks)",
+    "Smaller folder icons in the import and Copy / Move lists"
   ]
 }
