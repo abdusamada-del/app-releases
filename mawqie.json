@@ -1,16 +1,12 @@
 {
   "app": "mawqie",
-  "versionName": "6.9.2",
-  "versionCode": 52,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.2/Mawqie.apk",
-  "size": 8148964,
+  "versionName": "6.9.3",
+  "versionCode": 53,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/mawqie-v6.9.3/Mawqie.apk",
+  "size": 8168132,
   "notes": [
-    "Copy and Move to a folder now warn about points with the same name (Skip, Replace, or keep both)",
-    "Car: Search and Nearest removed; the map draws faster and no longer freezes",
-    "Car: speed dial moved to the driver's side (bottom left)",
-    "Car: Recenter sets the zoom for your speed, and the zoom follows your speed while driving",
-    "Car: compass at the top left switches between north up and driving direction",
-    "Settings \u203a Log keeps the last 5 errors",
-    "About \u203a Check for updates, and the app checks for new versions once a day"
+    "Folder screen: new Filter button (name with * ? wildcards or regex, Starts with PK SS PM JF JP HS HP HPM, Ends with, date, distance, invert)",
+    "With a filter on, Show / hide and Select visible work only on the filtered points; other points stay as they are",
+    "The title shows shown / total (filtered), e.g. 220 / 1258 (170)"
   ]
 }
