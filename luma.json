@@ -1,11 +1,12 @@
 {
   "app": "luma",
-  "versionName": "3.16",
-  "versionCode": 19,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v3.16/LumaPlayer.apk",
-  "size": 7809751,
+  "versionName": "4.01",
+  "versionCode": 20,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.01/LumaPlayer.apk",
+  "size": 8240202,
   "notes": [
-    "Set a thumbnail from any frame in the editor (Edit \u2192 Thumbnail)",
-    "Remove thumbnail brings back the original picture"
+    "Luma on Android Auto: video tiles, Folders and Tags on the car screen",
+    "Video only when parked, sound only while driving",
+    "Install with Shizuku and turn on Unknown sources in Android Auto developer settings"
   ]
 }
