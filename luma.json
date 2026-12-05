@@ -1,12 +1,11 @@
 {
   "app": "luma",
-  "versionName": "4.01",
-  "versionCode": 20,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.01/LumaPlayer.apk",
-  "size": 8240202,
+  "versionName": "4.02",
+  "versionCode": 21,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.02/LumaPlayer.apk",
+  "size": 8256590,
   "notes": [
-    "Luma on Android Auto: video tiles, Folders and Tags on the car screen",
-    "Video only when parked, sound only while driving",
-    "Install with Shizuku and turn on Unknown sources in Android Auto developer settings"
+    "Android Auto: fix attempt for Luma not opening on the car screen",
+    "Settings \u2192 Android Auto log shows what happened on the car (copy it for Claude)"
   ]
 }
