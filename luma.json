@@ -1,10 +1,12 @@
 {
   "app": "luma",
-  "versionName": "4.03",
-  "versionCode": 22,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.03/LumaPlayer.apk",
-  "size": 8256586,
+  "versionName": "4.04",
+  "versionCode": 23,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.04/LumaPlayer.apk",
+  "size": 8305742,
   "notes": [
-    "Android Auto: fixed Luma closing right after opening on the car screen"
+    "Merge: select videos \u2192 More \u2192 Merge (reorder, trim each part, pick a thumbnail)",
+    "Editor shows the picture live while you drag",
+    "Edit is now in the player menu"
   ]
 }
