@@ -1,10 +1,11 @@
 {
   "app": "luma",
-  "versionName": "4.05",
-  "versionCode": 24,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.05/LumaPlayer.apk",
+  "versionName": "4.06",
+  "versionCode": 25,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.06/LumaPlayer.apk",
   "size": 8305738,
   "notes": [
-    "Lists keep their scroll position after editing, details and other screens"
+    "Edited videos keep their original date, so they stay in place in the list",
+    "Thumbnail: crop the picture with ratios (Free, 16:9, 9:16, 1:1, 4:3) in the editor and in Merge"
   ]
 }
