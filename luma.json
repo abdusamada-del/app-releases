@@ -1,12 +1,10 @@
 {
   "app": "luma",
-  "versionName": "4.04",
-  "versionCode": 23,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.04/LumaPlayer.apk",
-  "size": 8305742,
+  "versionName": "4.05",
+  "versionCode": 24,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.05/LumaPlayer.apk",
+  "size": 8305738,
   "notes": [
-    "Merge: select videos \u2192 More \u2192 Merge (reorder, trim each part, pick a thumbnail)",
-    "Editor shows the picture live while you drag",
-    "Edit is now in the player menu"
+    "Lists keep their scroll position after editing, details and other screens"
   ]
 }
