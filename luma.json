@@ -1,11 +1,10 @@
 {
   "app": "luma",
-  "versionName": "4.06",
-  "versionCode": 25,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.06/LumaPlayer.apk",
-  "size": 8305738,
+  "versionName": "4.07",
+  "versionCode": 26,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.07/LumaPlayer.apk",
+  "size": 8322126,
   "notes": [
-    "Edited videos keep their original date, so they stay in place in the list",
-    "Thumbnail: crop the picture with ratios (Free, 16:9, 9:16, 1:1, 4:3) in the editor and in Merge"
+    "Caravan mode (Settings): Show video button on the car screen for passengers, switches off after the trip"
   ]
 }
