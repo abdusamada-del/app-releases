@@ -1,0 +1,13 @@
+{
+  "app": "camport",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.0/Camport_ver1.0.apk",
+  "size": 6104440,
+  "notes": [
+    "First version of Camport",
+    "Pick photos from an imported folder, a card reader or the camera (USB OTG)",
+    "Renames to date_time_number from the photo's EXIF, e.g. DSC00001.JPG → 20261210_235600_00001.JPG",
+    "Copies the renamed files to the folder you choose; originals and all EXIF data stay untouched"
+  ]
+}
