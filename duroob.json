@@ -1,15 +1,11 @@
 {
   "app": "duroob",
-  "versionName": "1.5",
-  "versionCode": 6,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.5/Duroob_v1.5.apk",
+  "versionName": "1.6",
+  "versionCode": 7,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.6/Duroob_v1.6.apk",
   "size": 8195300,
   "notes": [
-    "New point starts at the screen centre (red cross)",
-    "Edit line: drag the small circle in the middle of a section to bend it; tap the line to add a point (car routes keep their road)",
-    "Edit line: hold a section to make it straight, keep the road shape as movable points, or follow the roads",
-    "Recalculate all as manual can keep the road shape",
-    "White outline on/off in Line properties and line folder settings",
-    "Counts installs and updates (phone name and version, once per update; you can say no)"
+    "GPX and CSV files from WhatsApp now open in Duroob Map (Open with, or Share → Duroob Map)",
+    "Install/update report is sent without asking"
   ]
 }
