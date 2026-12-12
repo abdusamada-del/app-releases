@@ -1,10 +1,12 @@
 {
   "app": "luma",
-  "versionName": "4.07",
-  "versionCode": 26,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.07/LumaPlayer.apk",
+  "versionName": "4.08",
+  "versionCode": 27,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.08/LumaPlayer.apk",
   "size": 8322126,
   "notes": [
-    "Caravan mode (Settings): Show video button on the car screen for passengers, switches off after the trip"
+    "Luma opens on the tab you used last (Videos, Folders or Tags)",
+    "The big title stays up or down on every screen",
+    "Caravan mode buttons are now purple"
   ]
 }
