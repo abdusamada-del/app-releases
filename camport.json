@@ -1,15 +1,10 @@
 {
   "app": "camport",
-  "versionName": "1.3",
-  "versionCode": 4,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.3/Camport_ver1.3.apk",
-  "size": 5082934,
+  "versionName": "1.3.1",
+  "versionCode": 5,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.3.1/Camport_ver1.3.1.apk",
+  "size": 5083362,
   "notes": [
-    "Gallery: see all photos of a folder, pinch to change the grid (12, 7, 4, 3 or 2 per row)",
-    "Swipe through photos full screen, pinch to zoom, swipe up for all EXIF data",
-    "Edit EXIF of one photo or many at once (time shift, artist, copyright, description, location)",
-    "Long press to select, select all or a whole day, share, delete, rename or copy",
-    "Sort by date taken, date modified or name, and group by date",
-    "Bottom bar: Import, Gallery, Names"
+    "Fix: the app closed when opening the Gallery"
   ]
 }
