@@ -1,12 +1,11 @@
 {
   "app": "camport",
-  "versionName": "1.5",
-  "versionCode": 7,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.5/Camport_ver1.5.apk",
-  "size": 5602088,
+  "versionName": "1.5.1",
+  "versionCode": 8,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.5.1/Camport_ver1.5.1.apk",
+  "size": 5605368,
   "notes": [
-    "Edit EXIF: pick the location on a map (search a place, move the map under the pin)",
-    "Google Maps: drop a pin, Share → Camport, and the location is filled in",
-    "Paste a copied Google Maps link or coordinates"
+    "Map: My location button shows where you are (blue dot) and moves the map there",
+    "Map opens at your location when the photo has none"
   ]
 }
