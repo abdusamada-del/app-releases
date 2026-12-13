@@ -1,11 +1,15 @@
 {
   "app": "camport",
-  "versionName": "1.5.1",
-  "versionCode": 8,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.5.1/Camport_ver1.5.1.apk",
-  "size": 5605368,
+  "versionName": "1.6",
+  "versionCode": 9,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.6/Camport_ver1.6.apk",
+  "size": 5620880,
   "notes": [
-    "Map: My location button shows where you are (blue dot) and moves the map there",
-    "Map opens at your location when the photo has none"
+    "Photo view: swipe up and the photo slides up and gets smaller, with the details underneath (date, file, folder, camera, lens, size, ISO · focal length · EV · aperture · shutter)",
+    "Photo view: map preview with the photo as the pin and the address; tap to open Google Maps",
+    "Photo view: filmstrip of thumbnails at the bottom, drag it to scrub through photos; tap the photo to hide everything",
+    "Gallery ⋮ Filter: by camera, lens, focal length, aperture, shutter speed and ISO",
+    "Import: shorter Camera / Imported folder buttons, New name row removed (Name builder is in the ⋮ menu)",
+    "Slimmer bottom bar"
   ]
 }
