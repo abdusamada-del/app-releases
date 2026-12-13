@@ -1,12 +1,12 @@
 {
   "app": "camport",
-  "versionName": "1.4",
-  "versionCode": 6,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.4/Camport_ver1.4.apk",
-  "size": 5085714,
+  "versionName": "1.5",
+  "versionCode": 7,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.5/Camport_ver1.5.apk",
+  "size": 5602088,
   "notes": [
-    "Import tab: Sort in the ⋮ menu (date taken, date modified, name) with Group by date",
-    "Grouped by date: tap the circle by a date to select that whole day",
-    "Name builder is now in the Import ⋮ menu (Names tab removed)"
+    "Edit EXIF: pick the location on a map (search a place, move the map under the pin)",
+    "Google Maps: drop a pin, Share → Camport, and the location is filled in",
+    "Paste a copied Google Maps link or coordinates"
   ]
 }
