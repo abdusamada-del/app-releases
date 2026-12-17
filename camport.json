@@ -1,15 +1,12 @@
 {
   "app": "camport",
-  "versionName": "1.8",
-  "versionCode": 12,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.8/Camport_ver1.8.apk",
-  "size": 5646614,
+  "versionName": "1.9",
+  "versionCode": 13,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.9/Camport_ver1.9.apk",
+  "size": 5654318,
   "notes": [
-    "Photo info: Metered exposure in the Shooting card (≈ −2.0 EV, blue when darker than the meter, amber when brighter), like Sony's MM indicator",
-    "Gallery: fast-scroll slider on the right edge (shows while scrolling, drag it to jump, with a date bubble)",
-    "Gallery: back-to-top button at the top centre after scrolling down",
-    "Gallery ⋮ Rescan: read the folder again",
-    "Photo view: film strip thumbnails keep their shape (landscape wider), current one raised",
-    "Filter: smaller chips"
+    "Sony settings: ISO setting (Auto with its min–max, or the fixed ISO you set)",
+    "Photo view: ⋮ menu at the top right with Edit EXIF, Share, Delete, Rename with name pattern and Copy to folder",
+    "Photo info: more compact cards (same look)"
   ]
 }
