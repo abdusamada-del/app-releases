@@ -1,9 +1,9 @@
 {
   "app": "camport",
-  "versionName": "1.11",
-  "versionCode": 15,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.11/Camport_ver1.11.apk",
-  "size": 5668954,
+  "versionName": "1.11.1",
+  "versionCode": 16,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.11.1/Camport_ver1.11.1.apk",
+  "size": 5670530,
   "notes": [
     "Filter: new Mode section (M, A, S, P, Scene) at the top; also in the Compare summary",
     "Import ⋮ Rescan: reads the folder again and keeps your selection",
