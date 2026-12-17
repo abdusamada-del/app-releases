@@ -1,12 +1,15 @@
 {
   "app": "camport",
-  "versionName": "1.7.1",
-  "versionCode": 11,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.7.1/Camport_ver1.7.1.apk",
-  "size": 5640434,
+  "versionName": "1.8",
+  "versionCode": 12,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.8/Camport_ver1.8.apk",
+  "size": 5646614,
   "notes": [
-    "Photo details: the photo above the details now uses the full width (landscape) or full height (portrait) instead of a small box",
-    "Photo details: zoom is reset when the details open, so the whole photo shows",
-    "Photo details: the scroll position stays when you swipe to the next or previous photo"
+    "Photo info: Metered exposure in the Shooting card (≈ −2.0 EV, blue when darker than the meter, amber when brighter), like Sony's MM indicator",
+    "Gallery: fast-scroll slider on the right edge (shows while scrolling, drag it to jump, with a date bubble)",
+    "Gallery: back-to-top button at the top centre after scrolling down",
+    "Gallery ⋮ Rescan: read the folder again",
+    "Photo view: film strip thumbnails keep their shape (landscape wider), current one raised",
+    "Filter: smaller chips"
   ]
 }
