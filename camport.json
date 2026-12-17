@@ -1,14 +1,12 @@
 {
   "app": "camport",
-  "versionName": "1.7",
-  "versionCode": 10,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.7/Camport_ver1.7.apk",
-  "size": 5640422,
+  "versionName": "1.7.1",
+  "versionCode": 11,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.7.1/Camport_ver1.7.1.apk",
+  "size": 5640434,
   "notes": [
-    "Sony camera settings: Creative Look, DRO/HDR, focus mode, AF area, quality, high ISO NR, contrast/saturation/sharpness, white balance, shutter count (a6700 family) and more, read from the Sony MakerNote",
-    "Photo details: new Shooting and Sony settings cards in the compact style (mode, metering, white balance, flash, 35 mm equivalent, time zone)",
-    "All EXIF: readable names and values (e.g. Manual, Multi-segment, 1/160 s, f/2.8, sRGB), main tags first, technical ones last",
-    "Fix: Filter chips now show when they are selected (amber with a tick) and each section shows how many are chosen",
-    "Fix: details start at the top (date and Edit visible) when you swipe to another photo"
+    "Photo details: the photo above the details now uses the full width (landscape) or full height (portrait) instead of a small box",
+    "Photo details: zoom is reset when the details open, so the whole photo shows",
+    "Photo details: the scroll position stays when you swipe to the next or previous photo"
   ]
 }
