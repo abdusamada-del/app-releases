@@ -1,12 +1,12 @@
 {
   "app": "camport",
-  "versionName": "1.10",
-  "versionCode": 14,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.10/Camport_ver1.10.apk",
-  "size": 5668538,
+  "versionName": "1.11",
+  "versionCode": 15,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.11/Camport_ver1.11.apk",
+  "size": 5668954,
   "notes": [
-    "Compare: select photos in the gallery, then More → Compare",
-    "2 to 10 photos: a table with one column per photo; settings that differ are shown in amber (4+ photos scroll sideways, labels stay)",
-    "More than 10: a summary per setting with the range and how often each value was used; tap a value to show those photos in the gallery"
+    "Filter: new Mode section (M, A, S, P, Scene) at the top; also in the Compare summary",
+    "Import ⋮ Rescan: reads the folder again and keeps your selection",
+    "Rescan from Import or Gallery now refreshes both tabs"
   ]
 }
