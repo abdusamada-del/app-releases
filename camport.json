@@ -1,15 +1,14 @@
 {
   "app": "camport",
-  "versionName": "1.6",
-  "versionCode": 9,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.6/Camport_ver1.6.apk",
-  "size": 5620880,
+  "versionName": "1.7",
+  "versionCode": 10,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.7/Camport_ver1.7.apk",
+  "size": 5640422,
   "notes": [
-    "Photo view: swipe up and the photo slides up and gets smaller, with the details underneath (date, file, folder, camera, lens, size, ISO · focal length · EV · aperture · shutter)",
-    "Photo view: map preview with the photo as the pin and the address; tap to open Google Maps",
-    "Photo view: filmstrip of thumbnails at the bottom, drag it to scrub through photos; tap the photo to hide everything",
-    "Gallery ⋮ Filter: by camera, lens, focal length, aperture, shutter speed and ISO",
-    "Import: shorter Camera / Imported folder buttons, New name row removed (Name builder is in the ⋮ menu)",
-    "Slimmer bottom bar"
+    "Sony camera settings: Creative Look, DRO/HDR, focus mode, AF area, quality, high ISO NR, contrast/saturation/sharpness, white balance, shutter count (a6700 family) and more, read from the Sony MakerNote",
+    "Photo details: new Shooting and Sony settings cards in the compact style (mode, metering, white balance, flash, 35 mm equivalent, time zone)",
+    "All EXIF: readable names and values (e.g. Manual, Multi-segment, 1/160 s, f/2.8, sRGB), main tags first, technical ones last",
+    "Fix: Filter chips now show when they are selected (amber with a tick) and each section shows how many are chosen",
+    "Fix: details start at the top (date and Edit visible) when you swipe to another photo"
   ]
 }
