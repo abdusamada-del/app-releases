@@ -1,12 +1,13 @@
 {
   "app": "camport",
-  "versionName": "1.11.1",
-  "versionCode": 16,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.11.1/Camport_ver1.11.1.apk",
-  "size": 5670530,
+  "versionName": "1.12",
+  "versionCode": 17,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.12/Camport_ver1.12.apk",
+  "size": 5687743,
   "notes": [
-    "Filter: new Mode section (M, A, S, P, Scene) at the top; also in the Compare summary",
-    "Import ⋮ Rescan: reads the folder again and keeps your selection",
-    "Rescan from Import or Gallery now refreshes both tabs"
+    "New Nikon settings card: Picture Control with sharpening, clarity, contrast, brightness, saturation and hue, Active D-Lighting, focus and AF-area mode, quality, image area, noise reduction, vignette control, shutter count",
+    "Full Nikon lens name for DSLRs that don't write one (e.g. AF-S Nikkor 50mm f/1.8G), also in Filter and Compare",
+    "Filter: new camera settings sections: Style (Creative Look / Picture Control), Focus, AF area, ISO setting (Auto / Fixed), White balance, Metering, Flash",
+    "White balance for Nikon shows the exact setting (Auto 1, Cloudy, …) with its fine-tune"
   ]
 }
