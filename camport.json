@@ -1,11 +1,14 @@
 {
   "app": "camport",
-  "versionName": "1.13",
-  "versionCode": 18,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13/Camport_ver1.13.apk",
-  "size": 5688847,
+  "versionName": "1.13.1",
+  "versionCode": 19,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.1/Camport_ver1.13.1.apk",
+  "size": 5695719,
   "notes": [
-    "Shooting card: Sony Auto mode now shows the scene in Mode: AUTO intelligent, AUTO portrait, AUTO sports, AUTO macro, AUTO landscape, AUTO sunset, AUTO Night, AUTO Night portrait",
-    "The cell keeps its size: the scene word is smaller, moves to a second line when needed, and uses a short form (int, prtrt, mcr, lndscp, N…) only if it still doesn't fit"
+    "Gallery opens straight in your chosen sort order (capture dates are remembered, so it no longer re-sorts after a second)",
+    "Filter opens at once: camera settings are read in the background when a folder opens, saved, and refreshed by Rescan",
+    "Filter: Sony Auto scenes (AUTO landscape, AUTO macro…) in Mode, and a new DRO / D-Lighting section",
+    "White balance: Sony shows the Auto priority, e.g. Auto (Ambience), also in Filter",
+    "Camport opens in the tab you used last (Import or Gallery)"
   ]
 }
