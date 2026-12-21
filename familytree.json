@@ -1,11 +1,18 @@
 {
   "app": "familytree",
-  "versionName": "1.3",
-  "versionCode": 4,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.3/FamilyTree-v1.3.apk",
-  "size": 4675306,
+  "versionName": "1.4",
+  "versionCode": 5,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.4/FamilyTree-v1.4.apk",
+  "size": 4701562,
   "notes": [
-    "Updates now download through Android's Downloads: tap the finished download to install",
-    "FamilyTree no longer asks for permission to install apps, so Google Play Protect stops blocking it"
+    "Photo editor: crop under a round frame, turn 90°, straighten with a slider",
+    "Family name for each member, shown on the card and used in search",
+    "Type dates as DD/MM/YYYY (calendar still available)",
+    "Second phone number, with a Call button for each number",
+    "Sons and daughters link only to the parent they are added from; link the other parent from the child's card",
+    "Share a member (or with close family) over WhatsApp as a .familytree file that opens in FamilyTree",
+    "Bigger photos; each card is sized to its own content",
+    "Deceased members: grey card, black-and-white photo, \"Late\" ribbon and years",
+    "Menu → Settings – card display: choose what appears on the cards"
   ]
 }
