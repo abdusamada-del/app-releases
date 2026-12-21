@@ -1,14 +1,14 @@
 {
   "app": "camport",
-  "versionName": "1.13.1",
-  "versionCode": 19,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.1/Camport_ver1.13.1.apk",
-  "size": 5695719,
+  "versionName": "1.13.2",
+  "versionCode": 20,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.2/Camport_ver1.13.2.apk",
+  "size": 5701403,
   "notes": [
-    "Gallery opens straight in your chosen sort order (capture dates are remembered, so it no longer re-sorts after a second)",
-    "Filter opens at once: camera settings are read in the background when a folder opens, saved, and refreshed by Rescan",
-    "Filter: Sony Auto scenes (AUTO landscape, AUTO macro…) in Mode, and a new DRO / D-Lighting section",
-    "White balance: Sony shows the Auto priority, e.g. Auto (Ambience), also in Filter",
-    "Camport opens in the tab you used last (Import or Gallery)"
+    "Sharper gallery thumbnails, made from the photo itself at the tile's real size",
+    "Fast gallery: sharp thumbnails are saved on the phone (up to 200 MB, oldest removed first); new photos show their small preview at once and sharpen a moment later",
+    "Gallery: no album cover photo; a compact header with the folder name, photo/video count and date range",
+    "Saved thumbnails are removed when Camport deletes a photo, and when a folder is opened or rescanned after photos were deleted elsewhere",
+    "Back: in Import and Gallery it closes the app (in Gallery it ends a selection first); viewer, compare, name builder and map go back to where you came from"
   ]
 }
