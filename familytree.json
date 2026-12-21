@@ -1,0 +1,15 @@
+{
+  "app": "familytree",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.0/FamilyTree-v1.0.apk",
+  "size": 4963461,
+  "notes": [
+    "First version of FamilyTree",
+    "Add members with photo, name, date of birth, date of death, place, phone number and age",
+    "Grow the tree by relation: father, mother, husband, wife, son, daughter, brother, sister, father-in-law, mother-in-law",
+    "The tree is on an endless canvas: drag to move, pinch or double-tap to zoom",
+    "Print to PDF: whole tree or the visible part, A4/A3/Letter, split into labelled pages with an overview and a name index",
+    "Automatic update check with notification"
+  ]
+}
