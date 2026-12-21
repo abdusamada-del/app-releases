@@ -1,14 +1,11 @@
 {
   "app": "camport",
-  "versionName": "1.13.2",
-  "versionCode": 20,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.2/Camport_ver1.13.2.apk",
-  "size": 5701403,
+  "versionName": "1.13.3",
+  "versionCode": 21,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.3/Camport_ver1.13.3.apk",
+  "size": 5384986,
   "notes": [
-    "Sharper gallery thumbnails, made from the photo itself at the tile's real size",
-    "Fast gallery: sharp thumbnails are saved on the phone (up to 200 MB, oldest removed first); new photos show their small preview at once and sharpen a moment later",
-    "Gallery: no album cover photo; a compact header with the folder name, photo/video count and date range",
-    "Saved thumbnails are removed when Camport deletes a photo, and when a folder is opened or rescanned after photos were deleted elsewhere",
-    "Back: in Import and Gallery it closes the app (in Gallery it ends a selection first); viewer, compare, name builder and map go back to where you came from"
+    "Fix for Google Play Protect \"Harmful app\" warning: Camport no longer installs updates itself. Tap Update and Android downloads it; tap the finished download to install",
+    "Updates are checked only when Camport is opened (no background checks)"
   ]
 }
