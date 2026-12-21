@@ -1,18 +1,16 @@
 {
   "app": "familytree",
-  "versionName": "1.4",
-  "versionCode": 5,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.4/FamilyTree-v1.4.apk",
-  "size": 4701562,
+  "versionName": "1.5",
+  "versionCode": 6,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.5/FamilyTree-v1.5.apk",
+  "size": 4711386,
   "notes": [
-    "Photo editor: crop under a round frame, turn 90°, straighten with a slider",
-    "Family name for each member, shown on the card and used in search",
-    "Type dates as DD/MM/YYYY (calendar still available)",
-    "Second phone number, with a Call button for each number",
-    "Sons and daughters link only to the parent they are added from; link the other parent from the child's card",
-    "Share a member (or with close family) over WhatsApp as a .familytree file that opens in FamilyTree",
-    "Bigger photos; each card is sized to its own content",
-    "Deceased members: grey card, black-and-white photo, \"Late\" ribbon and years",
-    "Menu → Settings – card display: choose what appears on the cards"
+    "Updates install from inside the app again: allow \"Install unknown apps\" once, then tap Update",
+    "Adding a son or daughter also links the husband or wife (asks which one when there are several)",
+    "Remove a single link from a member's card; both people stay",
+    "Divorced husband / wife: add one, or mark a marriage as divorced (dashed line)",
+    "Tap the photo in Edit for Choose photo, Crop / rotate, Remove photo",
+    "Card colour for each member, chosen in Edit",
+    "Menu → Settings: Card display and Card spacing (gap between cards and between generations)"
   ]
 }
