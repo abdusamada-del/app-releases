@@ -1,16 +1,13 @@
 {
   "app": "familytree",
-  "versionName": "1.5",
-  "versionCode": 6,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.5/FamilyTree-v1.5.apk",
-  "size": 4711386,
+  "versionName": "1.6",
+  "versionCode": 7,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.6/FamilyTree-v1.6.apk",
+  "size": 4718658,
   "notes": [
-    "Updates install from inside the app again: allow \"Install unknown apps\" once, then tap Update",
-    "Adding a son or daughter also links the husband or wife (asks which one when there are several)",
-    "Remove a single link from a member's card; both people stay",
-    "Divorced husband / wife: add one, or mark a marriage as divorced (dashed line)",
-    "Tap the photo in Edit for Choose photo, Crop / rotate, Remove photo",
-    "Card colour for each member, chosen in Edit",
-    "Menu → Settings: Card display and Card spacing (gap between cards and between generations)"
+    "Tidier tree: each family's children get their own line, and families are placed so lines cross as little as possible",
+    "Move left / Move right on a member's card: change the order of brothers and sisters, or of whole families; the order is remembered",
+    "Hide family below / Show family below on a member's card, to fold away big branches (\"+N hidden\" shows under the card)",
+    "Menu → Settings → Card order: go back to the automatic order, or show all hidden branches"
   ]
 }
