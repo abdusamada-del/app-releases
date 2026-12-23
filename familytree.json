@@ -1,14 +1,17 @@
 {
   "app": "familytree",
-  "versionName": "1.7",
-  "versionCode": 8,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.7/FamilyTree-v1.7.apk",
-  "size": 4723798,
+  "versionName": "1.8",
+  "versionCode": 9,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.8/FamilyTree-v1.8.apk",
+  "size": 4738014,
   "notes": [
-    "New tree layout: each family sits directly under its parents, packed tightly, with no big empty gaps",
-    "Compact tree: brothers and sisters without children are stacked in short columns, so the tree is much narrower (Menu → Settings → Tree style to switch back to one long row)",
-    "The order of the top families is chosen so lines between married families stay short",
-    "PDF: poster sizes A2, A1 and A0 for printing the whole tree on one sheet",
-    "PDF: pages are cut between cards, so no card is split, and empty pages are left out"
+    "New Compact tree style: generations no longer have to sit in one row; families are placed at different heights so the whole tree is shaped like a page",
+    "Press and hold a card, then drag it anywhere: its family below moves with it, and the app remembers the place (\"Put back in place\" on the card undoes it)",
+    "Small hide / show button under every card that has family below; \"+N hidden\" shows how many are folded away",
+    "Hide a single member from the card; Menu → Hidden members shows them again",
+    "Curved connecting lines (Menu → Settings → Line style for straight lines)",
+    "Menu → Settings → Tree style: Compact, By generation or Wide (Card order moved to Menu → Arrange)",
+    "Move left / Move right are gone from the card (dragging replaces them); orders you already set are kept",
+    "Menu → Arrange: Auto arrange puts every card back in the app's own arrangement (your current one is kept as \"Before auto arrange\"); save your own arrangements by name and switch between them"
   ]
 }
