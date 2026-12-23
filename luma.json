@@ -1,10 +1,11 @@
 {
   "app": "luma",
-  "versionName": "4.09",
-  "versionCode": 28,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.09/LumaPlayer.apk",
-  "size": 8340098,
+  "versionName": "4.10",
+  "versionCode": 29,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/luma-v4.10/LumaPlayer.apk",
+  "size": 8356478,
   "notes": [
-    "Audio sync for Android Auto (Settings): fix sound/picture delay on the car screen, save per car"
+    "Fast-scroll handle on long lists (drag it, the bubble shows where you are)",
+    "Flick fast and a \u2191 / \u2193 button jumps to the top or bottom"
   ]
 }
