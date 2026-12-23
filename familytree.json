@@ -1,13 +1,14 @@
 {
   "app": "familytree",
-  "versionName": "1.6",
-  "versionCode": 7,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.6/FamilyTree-v1.6.apk",
-  "size": 4718658,
+  "versionName": "1.7",
+  "versionCode": 8,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.7/FamilyTree-v1.7.apk",
+  "size": 4723798,
   "notes": [
-    "Tidier tree: each family's children get their own line, and families are placed so lines cross as little as possible",
-    "Move left / Move right on a member's card: change the order of brothers and sisters, or of whole families; the order is remembered",
-    "Hide family below / Show family below on a member's card, to fold away big branches (\"+N hidden\" shows under the card)",
-    "Menu → Settings → Card order: go back to the automatic order, or show all hidden branches"
+    "New tree layout: each family sits directly under its parents, packed tightly, with no big empty gaps",
+    "Compact tree: brothers and sisters without children are stacked in short columns, so the tree is much narrower (Menu → Settings → Tree style to switch back to one long row)",
+    "The order of the top families is chosen so lines between married families stay short",
+    "PDF: poster sizes A2, A1 and A0 for printing the whole tree on one sheet",
+    "PDF: pages are cut between cards, so no card is split, and empty pages are left out"
   ]
 }
