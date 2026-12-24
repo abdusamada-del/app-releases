@@ -1,11 +1,13 @@
 {
   "app": "duroob",
-  "versionName": "1.6",
-  "versionCode": 7,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.6/Duroob_v1.6.apk",
-  "size": 8195300,
+  "versionName": "1.7",
+  "versionCode": 8,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.7/Duroob_v1.7.apk",
+  "size": 8220860,
   "notes": [
-    "GPX and CSV files from WhatsApp now open in Duroob Map (Open with, or Share → Duroob Map)",
-    "Install/update report is sent without asking"
+    "Guide line: point › More › Guide line, with up to 10 stops (Add as next stop, Edit stops, Shortest order)",
+    "Google, Traffic and 2GIS maps built in (no map file needed); map list grouped with headings; Esri removed",
+    "Search: exact name first; hints \"Point name\" / \"Number\"",
+    "Top bar: separate Points and Tracks buttons; GPS status now on the bottom-left position button"
   ]
 }
