@@ -1,10 +1,11 @@
 {
   "app": "duroob",
-  "versionName": "1.8.1",
-  "versionCode": 10,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.8.1/Duroob_v1.8.1.apk",
-  "size": 8221024,
+  "versionName": "1.9",
+  "versionCode": 11,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9/Duroob_v1.9.apk",
+  "size": 51604933,
   "notes": [
-    "Fix: points at exactly the same spot now always show both labels (the back one peeks out by half)"
+    "Line waypoints now shown on the map with the line (switch \"Show waypoints\" in Line properties / line folder)",
+    "New in ☰ menu: Line from ring diagram — photo of the MV ring diagram → straight line from the primary, named after the feeder"
   ]
 }
