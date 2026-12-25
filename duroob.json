@@ -1,13 +1,12 @@
 {
   "app": "duroob",
-  "versionName": "1.7",
-  "versionCode": 8,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.7/Duroob_v1.7.apk",
-  "size": 8220860,
+  "versionName": "1.8",
+  "versionCode": 9,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.8/Duroob_v1.8.apk",
+  "size": 8220916,
   "notes": [
-    "Guide line: point › More › Guide line, with up to 10 stops (Add as next stop, Edit stops, Shortest order)",
-    "Google, Traffic and 2GIS maps built in (no map file needed); map list grouped with headings; Esri removed",
-    "Search: exact name first; hints \"Point name\" / \"Number\"",
-    "Top bar: separate Points and Tracks buttons; GPS status now on the bottom-left position button"
+    "Points shown like Locus: every icon from zoom 15, labels stay at their point and are never hidden",
+    "Stations at the same spot show a small pile of labels",
+    "Nearest side button moved lower and made wider"
   ]
 }
