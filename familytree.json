@@ -1,17 +1,13 @@
 {
   "app": "familytree",
-  "versionName": "1.8",
-  "versionCode": 9,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.8/FamilyTree-v1.8.apk",
-  "size": 4738014,
+  "versionName": "1.9",
+  "versionCode": 10,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.9/FamilyTree-v1.9.apk",
+  "size": 4738174,
   "notes": [
-    "New Compact tree style: generations no longer have to sit in one row; families are placed at different heights so the whole tree is shaped like a page",
-    "Press and hold a card, then drag it anywhere: its family below moves with it, and the app remembers the place (\"Put back in place\" on the card undoes it)",
-    "Small hide / show button under every card that has family below; \"+N hidden\" shows how many are folded away",
-    "Hide a single member from the card; Menu → Hidden members shows them again",
-    "Curved connecting lines (Menu → Settings → Line style for straight lines)",
-    "Menu → Settings → Tree style: Compact, By generation or Wide (Card order moved to Menu → Arrange)",
-    "Move left / Move right are gone from the card (dragging replaces them); orders you already set are kept",
-    "Menu → Arrange: Auto arrange puts every card back in the app's own arrangement (your current one is kept as \"Before auto arrange\"); save your own arrangements by name and switch between them"
+    "The automatic arrangement is one row per generation again, as in 1.7 (Menu → Arrange → Auto arrange also switches back to it)",
+    "Dragging a card now moves only that member; the family below stays where it is",
+    "Compact style (Menu → Settings → Tree style) fixed: brothers and sisters stay together in one row under their parents, and in-law parents sit just above their child",
+    "If cards look out of place after updating, use Menu → Arrange → Auto arrange (your current places are kept as \"Before auto arrange\")"
   ]
 }
