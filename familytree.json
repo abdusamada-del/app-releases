@@ -1,15 +1,16 @@
 {
   "app": "familytree",
-  "versionName": "1.10",
-  "versionCode": 11,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.10/FamilyTree-v1.10.apk",
-  "size": 4741682,
+  "versionName": "1.11",
+  "versionCode": 12,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.11/FamilyTree-v1.11.apk",
+  "size": 4747590,
   "notes": [
-    "The line between husband and wife stays connected when you move either of them",
-    "Lines are vertical and horizontal again (Menu → Settings → Line style for curves)",
-    "Press and hold a connecting line, then drag it: the horizontal part moves up or down, and the line stays vertical and horizontal; the change is remembered",
-    "Move several cards together: tap a card, choose \"Select several to move\", tap the other cards, then press and hold one of them and drag",
-    "\"Put back in place\" on a member's card also straightens their line, and Menu → Arrange → Auto arrange straightens all lines",
-    "Saved arrangements now include moved lines"
+    "A wife is no longer always placed to the right of her husband: whoever married in sits on the side where their own parents are, so the lines are shorter",
+    "The husband–wife line is always drawn, also when the two cards are moved apart (and the line between two parents who are not married is drawn too)",
+    "The children's line always starts from the middle of the husband–wife line",
+    "While you drag a card, its lines follow it live instead of disappearing",
+    "The husband–wife line takes the shortest way between the two cards",
+    "Lines move by section: hold the piece next to a child to move only that piece up to the nearest junction, or hold the common line from the parents to move it as one piece. Every branch stays joined",
+    "Auto snapping: a card you let go near another card's edge, middle or row lines up with it, and a line let go close to its straight place settles back"
   ]
 }
