@@ -1,11 +1,12 @@
 {
   "app": "camport",
-  "versionName": "1.13.3",
-  "versionCode": 21,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.13.3/Camport_ver1.13.3.apk",
-  "size": 5384986,
+  "versionName": "1.14",
+  "versionCode": 22,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/camport-v1.14/Camport_ver1.14.apk",
+  "size": 5389402,
   "notes": [
-    "Fix for Google Play Protect \"Harmful app\" warning: Camport no longer installs updates itself. Tap Update and Android downloads it; tap the finished download to install",
-    "Updates are checked only when Camport is opened (no background checks)"
+    "Import: from the camera card there is one Rename and copy button, as before; from a phone folder there are two: Copy (left) and Move (right). Move deletes each original only after its copy is complete",
+    "Copy/move checks the file's current size, so a photo edited in the Gallery (e.g. new location) copies correctly without a Rescan; Import refreshes after a Gallery edit",
+    "Before Rename and copy / move, Camport re-reads the selected files, so edits made since the folder was read are used"
   ]
 }
