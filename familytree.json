@@ -1,16 +1,12 @@
 {
   "app": "familytree",
-  "versionName": "1.11",
-  "versionCode": 12,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.11/FamilyTree-v1.11.apk",
-  "size": 4747590,
+  "versionName": "1.12",
+  "versionCode": 13,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.12/FamilyTree-v1.12.apk",
+  "size": 4749958,
   "notes": [
-    "A wife is no longer always placed to the right of her husband: whoever married in sits on the side where their own parents are, so the lines are shorter",
-    "The husband–wife line is always drawn, also when the two cards are moved apart (and the line between two parents who are not married is drawn too)",
-    "The children's line always starts from the middle of the husband–wife line",
-    "While you drag a card, its lines follow it live instead of disappearing",
-    "The husband–wife line takes the shortest way between the two cards",
-    "Lines move by section: hold the piece next to a child to move only that piece up to the nearest junction, or hold the common line from the parents to move it as one piece. Every branch stays joined",
-    "Auto snapping: a card you let go near another card's edge, middle or row lines up with it, and a line let go close to its straight place settles back"
+    "In a column of brothers and sisters, holding the line next to one card now selects only that card's piece, up to where it meets the column line, instead of the whole line",
+    "That line also goes into the side of the card that faces the column, also when the card was moved past it",
+    "Every line moves by section now: the husband–wife line (when the two cards are apart), the line between two parents, the piece from the parents down to the common line (sideways), the common line (up and down), and each child's own piece. Each part stays joined at both ends"
   ]
 }
