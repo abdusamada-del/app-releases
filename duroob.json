@@ -1,12 +1,10 @@
 {
   "app": "duroob",
-  "versionName": "1.8",
-  "versionCode": 9,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.8/Duroob_v1.8.apk",
-  "size": 8220916,
+  "versionName": "1.8.1",
+  "versionCode": 10,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.8.1/Duroob_v1.8.1.apk",
+  "size": 8221024,
   "notes": [
-    "Points shown like Locus: every icon from zoom 15, labels stay at their point and are never hidden",
-    "Stations at the same spot show a small pile of labels",
-    "Nearest side button moved lower and made wider"
+    "Fix: points at exactly the same spot now always show both labels (the back one peeks out by half)"
   ]
 }
