@@ -1,15 +1,16 @@
 {
   "app": "familytree",
-  "versionName": "1.13",
-  "versionCode": 14,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.13/FamilyTree-v1.13.apk",
-  "size": 4759730,
+  "versionName": "1.14",
+  "versionCode": 15,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.14/FamilyTree-v1.14.apk",
+  "size": 4766190,
   "notes": [
-    "Moving and arranging rebuilt: once you move anything by hand, every card and line stays exactly where you put it. Adding a member or changing settings no longer shifts your arrangement",
-    "Each family's line is made of pieces: the stem from the parents, the bar the children hang from, column lines, and one branch per child. Holding a line picks up only that piece and turns only it orange",
-    "Each piece follows your finger its own way (upright pieces sideways, flat pieces up and down) and the pieces next to it stretch, so lines are always joined, also while you drag",
-    "New members are put beside their relatives where there is room, without moving anyone else",
-    "Auto arrange gives you the automatic tree again (your arrangement is saved first, so you can go back)",
-    "Your current arrangement is kept: it turns into the new kind of places the first time you open the app, and looks the same"
+    "New menu item \"Members birthday\": the next 10 birthdays in date order, with how many days until each and the age they turn. Tap a name to find them in the tree",
+    "A reminder at 9 AM the day before each birthday (\"🎂 Name's birthday is tomorrow\")",
+    "For members who passed away, a remembrance reminder the day before the anniversary (\"Remembering Name\"), when their date of death is entered",
+    "Reminders are set each time you open the app; after the phone restarts they start again once you open it",
+    "When a husband and wife are moved, their children's line now always starts below the husband–wife line, instead of going up to where it used to be. A child placed higher than the parents gets their own branch up to their card",
+    "New \"Put brothers and sisters side by side\" when you tap a member who is in a column: the brothers and sisters line up in one row under their parents, each with their husband or wife beside them, and the cards to the right move over to make room. Auto arrange puts them back",
+    "Dragging a card up out of a column into the row above now joins it to the parents' line from the top"
   ]
 }
