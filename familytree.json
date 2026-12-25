@@ -1,13 +1,15 @@
 {
   "app": "familytree",
-  "versionName": "1.9",
-  "versionCode": 10,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.9/FamilyTree-v1.9.apk",
-  "size": 4738174,
+  "versionName": "1.10",
+  "versionCode": 11,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/familytree-v1.10/FamilyTree-v1.10.apk",
+  "size": 4741682,
   "notes": [
-    "The automatic arrangement is one row per generation again, as in 1.7 (Menu → Arrange → Auto arrange also switches back to it)",
-    "Dragging a card now moves only that member; the family below stays where it is",
-    "Compact style (Menu → Settings → Tree style) fixed: brothers and sisters stay together in one row under their parents, and in-law parents sit just above their child",
-    "If cards look out of place after updating, use Menu → Arrange → Auto arrange (your current places are kept as \"Before auto arrange\")"
+    "The line between husband and wife stays connected when you move either of them",
+    "Lines are vertical and horizontal again (Menu → Settings → Line style for curves)",
+    "Press and hold a connecting line, then drag it: the horizontal part moves up or down, and the line stays vertical and horizontal; the change is remembered",
+    "Move several cards together: tap a card, choose \"Select several to move\", tap the other cards, then press and hold one of them and drag",
+    "\"Put back in place\" on a member's card also straightens their line, and Menu → Arrange → Auto arrange straightens all lines",
+    "Saved arrangements now include moved lines"
   ]
 }
