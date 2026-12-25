@@ -1,12 +1,11 @@
 {
   "app": "duroob",
-  "versionName": "1.9.2",
-  "versionCode": 13,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9.2/Duroob_v1.9.2.apk",
+  "versionName": "1.9.3",
+  "versionCode": 14,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9.3/Duroob_v1.9.3.apk",
   "size": 51625413,
   "notes": [
-    "Ring diagram: small screenshots read better (enlarged), split names joined, misread digits fixed",
-    "Ring diagram: stations put on the right branch (box outline / PM marker)",
-    "Ring diagram: \"+ Add station\" in each line, and \"Show read text\""
+    "Ring diagram: every station on screen is listed (no ring-off detection) — untick what you don't need",
+    "Ring diagram: names cut off at the screen edge are ignored"
   ]
 }
