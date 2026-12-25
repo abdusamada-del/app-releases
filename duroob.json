@@ -1,11 +1,12 @@
 {
   "app": "duroob",
-  "versionName": "1.9",
-  "versionCode": 11,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9/Duroob_v1.9.apk",
-  "size": 51604933,
+  "versionName": "1.9.1",
+  "versionCode": 12,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9.1/Duroob_v1.9.1.apk",
+  "size": 51617221,
   "notes": [
-    "Line waypoints now shown on the map with the line (switch \"Show waypoints\" in Line properties / line folder)",
-    "New in ☰ menu: Line from ring diagram — photo of the MV ring diagram → straight line from the primary, named after the feeder"
+    "Ring diagram: branches become separate lines from the split station; each stops at its ring-off (open point)",
+    "Ring diagram: primary read from the yellow box; PK/SS last letter A–F ignored",
+    "Ring diagram: Take photo or Choose image"
   ]
 }
