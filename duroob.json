@@ -1,11 +1,12 @@
 {
   "app": "duroob",
-  "versionName": "1.9.3",
-  "versionCode": 14,
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9.3/Duroob_v1.9.3.apk",
-  "size": 51625413,
+  "versionName": "1.9.4",
+  "versionCode": 15,
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/duroob-v1.9.4/Duroob_v1.9.4.apk",
+  "size": 51629509,
   "notes": [
-    "Ring diagram: every station on screen is listed (no ring-off detection) — untick what you don't need",
-    "Ring diagram: names cut off at the screen edge are ignored"
+    "Ring diagram: second, closer read of the diagram so small PM labels are found",
+    "Ring diagram: more misread digits fixed (PM12R5 → PM1285), bare numbers under a marker read as PM",
+    "Ring diagram: PK/SS always on the cable through their box (correct branch)"
   ]
 }
