@@ -1,10 +1,10 @@
 {
   "app": "vloader",
-  "versionName": "1.4",
-  "url": "https://github.com/abdusamada-del/app-releases/releases/download/vloader-v1.4/vloader_ver1.4.apk",
-  "size": 24606803,
+  "versionName": "1.5",
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/vloader-v1.5/vloader_ver1.5.apk",
+  "size": 24617971,
   "notes": [
-    "New \"Update app\" button in Settings: it downloads the new version and opens the installer",
-    "A notification tells you when a new version of Vloader is out"
+    "When YouTube blocks your connection, Vloader now runs YouTube's check in a hidden browser and tries again, without a sign-in",
+    "If YouTube still blocks it, Vloader says so in plain words and lists what to try"
   ]
 }
