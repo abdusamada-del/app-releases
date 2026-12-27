@@ -1,0 +1,10 @@
+{
+  "app": "vloader",
+  "versionName": "1.4",
+  "url": "https://github.com/abdusamada-del/app-releases/releases/download/vloader-v1.4/vloader_ver1.4.apk",
+  "size": 24606803,
+  "notes": [
+    "New \"Update app\" button in Settings: it downloads the new version and opens the installer",
+    "A notification tells you when a new version of Vloader is out"
+  ]
+}
